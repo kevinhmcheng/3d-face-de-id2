@@ -44,7 +44,7 @@ This package is tested using a computer system: with Ubuntu 18.04.6 LTS and Pyto
 
 - [2] Kevin H. M. Cheng, Yang Liu, Marko Savic, Haoyu Chen, Zitong Yu, and Guoying Zhao. Surrogate Face: De-Identification with Preserving Multi-Facial Attributes. Available at SSRN 4772694.
 - [3] Kevin H. M. Cheng, Zitong Yu, Haoyu Chen, and Guoying Zhao. Benchmarking 3D Face De-identification with Preserving Facial Attibutes. In International Conference on Image Processing (ICIP), 2022.
-- [4] https://www.cs.binghamton.edu/~lijun/Research/3DFE/3DFE\_Analysis.html
+- [4] https://www.cs.binghamton.edu/~lijun/Research/3DFE/3DFE_Analysis.html
 - [5] https://github.com/yunjey/stargan
 - [6] V. Mirjalili, S. Raschka, A. Namboodiri and A. Ross. Semi-adversarial networks: Convolutional autoencoders for imparting privacy to face images. International Conference on Biometrics (ICB), 2018.
 - [7] Y. Choi, M. Choi, M. Kim, J.W. Ha, S. Kim and J. Choo. Stargan: Unified generative adversarial networks for multi-domain image-to-image translation. In IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2018.
